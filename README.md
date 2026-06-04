@@ -1,1 +1,1 @@
-https://hostel-management-94ww.onrender.com
+https://hospital-managment-thti.onrender.com
